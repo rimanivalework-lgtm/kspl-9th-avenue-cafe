@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <link rel="stylesheet" href="assets/css/slick/slick.css">
+    <link rel="stylesheet" href="assets/css/slick/slick-theme.css">
+    <title>Screen 6</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- <link rel="stylesheet" href="assets/css/responsive-4k.css" /> -->
+
+    <style>
+        /* .w130 {
+            width: 130px;
+        } */
+
+        .fs60 {
+            font-size: 60px;
+        }
+        .fs30 {
+            font-size: 30px;
+        }
+
+        .second-section-icon {
+            object-fit: contain;
+        }
+
+        .border {
+            border-color: rgba(255, 255, 255, 0.3) !important;
+        }
+
+        /*  */
+        .queue-times-section .dish-box1,
+        .queue-times-section .dish-box2 {
+            border-radius: 8px;
+        }
+
+        .fs70 {
+            font-size: 70px;
+        }
+
+        .fw4 {
+            font-weight: 400;
+        }
+
+        .fw7 {
+            font-weight: 700;
+        }
+
+        .content_center {
+            width: 85%;
+            max-width: 1200px;
+        }
+    </style>
+
+
+</head>
+
+<body onload="startTime()" id="full_screen" class="mybg" height="100%">
+
+    <div class="screenslider">
+        <!-- first screen -->
+        <div class="screens1">
+            <div class="first-section">
+                <div class="container-fluid" style="padding:0px 2%">
+                    <div class="d-flex justify-content-between p-2">
+                        <div class="logo-section">
+                            <img class=""
+                                src="https://foodiisoftpro.com/access/uptown/assets/img/9thAvenueCafe_Logo_FA-01.png"
+                                alt="" width="100%" />
+                        </div>
+                        <div class="d-flex text-white time-n-date-section">
+                            <div class="time-section">
+                                <div class="d-flex div-space">
+                                    <div class="d-flex align-items-center" style="margin-right: 20px">
+                                        <img src="https://foodiisoftpro.com/access/uptown/assets/img/clock.png" alt=""
+                                            width="40px" />
+                                    </div>
+                                    <div class="fs30" id="runningTime"></div>
+                                </div>
+                            </div>
+                            <div class="date-section">
+                                <div class="d-flex div-space">
+                                    <div class="d-flex align-items-center" style="margin-right: 20px">
+                                        <img src="https://foodiisoftpro.com/access/uptown/assets/img/calendar.png"
+                                            alt="" width="40px" />
+                                    </div>
+                                    <div class="fs30">Sep 11, 2025 </div>
+                                </div>
+                            </div>
+                            <div class="full_screen_div">
+                                <img src="https://foodiisoftpro.com/access/uptown/assets/img/full_screen.png" id=""
+                                    onclick="openFullscreen();" alt="full screen icon" class="img-responsive"
+                                    width="40px">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="second-section mx-auto">
+                <div class="container">
+                    <div class="second-stats-section text-white fs22tofs14 fw7">
+                        <div class="text-center mb-5 fs50to30">Total Customers Served</div>
+                        <div id="counterList1"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="third-section">
+                <div class="fs140to70 text-white fw4 text-center mb-5">
+                    Speciality Counter Serving Time
+                </div>
+                <div class="container">
+                    <div class="sub-third-section">
+                        <div class="queue-times-section d-flex justify-content-center">
+                            <div class="content_center_time">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- second screen -->
+        <div class="screens2">
+            <div class="first-section">
+                <div class="container-fluid" style="padding:0px 2%">
+                    <div class="d-flex justify-content-between p-2">
+                        <div class="logo-section">
+                            <img class=""
+                                src="https://foodiisoftpro.com/access/uptown/assets/img/9thAvenueCafe_Logo_FA-01.png"
+                                alt="" width="100%" />
+                        </div>
+                        <div class="d-flex text-white time-n-date-section">
+                            <div class="time-section">
+                                <div class="d-flex div-space">
+                                    <div class="d-flex align-items-center" style="margin-right: 20px">
+                                        <img src="https://foodiisoftpro.com/access/uptown/assets/img/clock.png" alt=""
+                                            width="40px" />
+                                    </div>
+                                    <div class="fs30" id="runningTime2"></div>
+                                </div>
+                            </div>
+                            <div class="date-section">
+                                <div class="d-flex div-space">
+                                    <div class="d-flex align-items-center" style="margin-right: 20px">
+                                        <img src="https://foodiisoftpro.com/access/uptown/assets/img/calendar.png"
+                                            alt="" width="40px" />
+                                    </div>
+                                    <div class="fs30">Sep 11, 2025 </div>
+                                </div>
+                            </div>
+                            <div class="full_screen_div">
+                                <img src="https://foodiisoftpro.com/access/uptown/assets/img/full_screen.png" id=""
+                                    onclick="openFullscreen();" alt="full screen icon" class="img-responsive"
+                                    width="40px">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="second-section mx-auto">
+                <div class="container">
+                    <div class="second-stats-section text-white fs22tofs14 fw7">
+                        <div class="text-center mb-5 fs50to30">Total Customers Served</div>
+                        <div id="counterList2"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="third-section">
+                <div class="fs140to70 text-white fw4 text-center mb-2">
+                    Today's Favorites
+                </div>
+                <div class="container">
+                    <div class="sub-third-section-favorite"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- third screen -->
+        <div class="screens3">
+            <div class="first-section">
+                <div class="container-fluid" style="padding:0px 2%">
+                    <div class="d-flex justify-content-between p-2">
+                        <div class="logo-section">
+                            <img class=""
+                                src="https://foodiisoftpro.com/access/uptown/assets/img/9thAvenueCafe_Logo_FA-01.png"
+                                alt="" width="100%" />
+                        </div>
+                        <div class="d-flex text-white time-n-date-section">
+                            <div class="time-section">
+                                <div class="d-flex div-space">
+                                    <div class="d-flex align-items-center" style="margin-right: 20px">
+                                        <img src="https://foodiisoftpro.com/access/uptown/assets/img/clock.png" alt=""
+                                            width="40px" />
+                                    </div>
+                                    <div class="fs30" id="runningTime3"></div>
+                                </div>
+                            </div>
+                            <div class="date-section">
+                                <div class="d-flex div-space">
+                                    <div class="d-flex align-items-center" style="margin-right: 20px">
+                                        <img src="https://foodiisoftpro.com/access/uptown/assets/img/calendar.png"
+                                            alt="" width="40px" />
+                                    </div>
+                                    <div class="fs30">Sep 11, 2025 </div>
+                                </div>
+                            </div>
+                            <div class="full_screen_div">
+                                <img src="https://foodiisoftpro.com/access/uptown/assets/img/full_screen.png" id=""
+                                    onclick="openFullscreen();" alt="full screen icon" class="img-responsive"
+                                    width="40px">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="second-section mx-auto">
+                <div class="container">
+                    <div class="second-stats-section text-white fs22tofs14 fw7">
+                        <div class="text-center mb-5 fs50to30">Total Customers Served</div>
+                        <div id="counterList3"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="third-section">
+                <div class="fs140to70 text-white fw4 text-center mb-2">
+                    Today's Special
+                </div>
+                <div class="container">
+                    <div class="sub-third-section">
+                        <div class="content_center_dish"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/counter.js"></script>
+    <script src="assets/js/counter-serving-time.js"></script>
+    <script src="assets/js/todays-special.js"></script>
+    <script src="assets/js/todays-favorite.js"></script>
+
+    <script type="text/javascript">
+        $('.rectangle-shape').slick({
+            dots: false,
+            infinite: true,
+            speed: 500,
+            slidesToShow: 1,
+            arrows: false,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 1500,
+            fade: true,
+            cssEase: 'ease-in-out',
+        })
+    </script>
+
+    <script type="text/javascript">
+        $('.screenslider').slick({
+            dots: false,
+            infinite: true,
+            speed: 1000,
+            slidesToShow: 1,
+            arrows: false,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            fade: true,
+            pauseOnHover: false,
+            cssEase: 'ease-in-out',
+        })
+        $('.screenslider').on('setPosition', function () {
+            $(this).find('.slick-slide').height('auto');
+            var slickTrack = $(this).find('.slick-track');
+            var slickTrackHeight = slickTrack.height();
+            $(this).find('.slick-slide').css('height', slickTrackHeight + 'px');
+        });
+    </script>
+
+    <script type="text/javascript">
+        function startTime() {
+            const today = new Date();
+            var hours = today.getHours();
+            var minutes = today.getMinutes();
+            var seconds = today.getSeconds();
+            var ampm = hours >= 12 ? 'PM' : 'AM';
+            hours = hours % 12;
+            hours = hours ? hours : 12;
+            minutes = minutes < 10 ? '0' + minutes : minutes;
+            seconds = seconds < 10 ? '0' + seconds : seconds;
+            var strTime = hours + ':' + minutes + ':' + seconds + ' ' + ampm;
+            $('#runningTime,#runningTime2,#runningTime3,#runningTime4').html(strTime);
+            setTimeout(startTime, 1000);
+        }
+    </script>
+
+    <script>
+        var elem = document.getElementById("full_screen");
+        function openFullscreen() {
+            if (elem.requestFullscreen) {
+                elem.requestFullscreen();
+            } else if (elem.webkitRequestFullscreen) { /* Safari */
+                elem.webkitRequestFullscreen();
+            } else if (elem.msRequestFullscreen) { /* IE11 */
+                elem.msRequestFullscreen();
+            }
+        }
+    </script>
+
+    <script>
+        $('.full_screen_div').click(function () {
+            $('.full_screen_div').hide();
+            $('.full_screen_div').next().css("visibility", "visible");
+        });
+    </script>
+
+</body>
+
+</html>
